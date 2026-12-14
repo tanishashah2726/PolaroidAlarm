@@ -7,22 +7,6 @@ Its basically an alarm clock that looks like a Polaroid camera.
 This Polaroid Alarm clock was inspired by the BLARE project from HackClub StarDance. It uses a XIAO ESP32C3, with 4 keys to adjust and set the time on the clock, and a TFT Screen to display the time. It uses Arduino firmware and served as a learning opportunity for custom PCB designing, CAD, and firmware development.
 
 
-
-## Parts for Building it
-
-- 1x Seeed XIAO ESP32C3
-- 4x MX-Style Keyboard Switches
-- 4x White Blank DSA Keycaps
-- 1x 2.25in TFT Screen
-- 1x 3.3V Piezo Buzzer
-- 1x 2.54mm 8 Pin Male Header
-- 8x 20cm Female-Female Jumper Wires
-- 8x M3x5x4 Heatset Inserts
-- 4x M3x8mm Screws
-- 4x M3x16mm Screws
-- Custom PCB
-
-
 ## PCB
 I designed a custom PCB for 4 keys to keep it simple yet functional. I used KiCAD for the schematic and designing. I also customized the PCB a bit because why not.
 
@@ -50,6 +34,23 @@ The Polaroid Alarm uses Arduino for the firmware. It simply programs four differ
 
 
 (btw for this part I did use a bit of Ai to learn how to code it and what everything does because I didn't know how to do it)
+
+
+## Bill of Materials
+
+- 1x Seeed XIAO ESP32C3
+- 4x MX-Style Keyboard Switches
+- 4x White Blank DSA Keycaps
+- 1x 2.25in TFT Screen
+- 1x 3.3V Piezo Buzzer
+- 1x 2.54mm 8 Pin Male Header
+- 8x 20cm Female-Female Jumper Wires
+- 8x M3x5x4 Heatset Inserts
+- 4x M3x8mm Screws
+- 4x M3x16mm Screws
+- Custom PCB
+
+
 
 ## Credits
 Thank you to HackClub for basically teaching me how to do this. After following their tutorial I learned how to CAD and designing PCBs as well as code using Arduino. 
